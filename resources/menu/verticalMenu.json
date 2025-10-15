@@ -1,0 +1,41 @@
+
+{
+  "menu": [
+    {
+      "name": "Aktarım",
+      "icon": "menu-icon tf-icons bx bxl-php",
+      "slug": "#",
+      "submenu": [
+        {
+          "url": "daktilo",
+          "name": "Daktilo",
+          "slug": "daktilo"
+        },
+        {
+          "url": "cm",
+          "name": "CM",
+          "slug": "cm"
+        }
+      ]
+    },
+    {
+      "name": "Kullanıcılar",
+      "icon": "menu-icon tf-icons bx bxs-user",
+      "url" : "all-profiles",
+      "slug": "all-profiles"
+    },
+    {
+      "name": "Veritabanı Dışa Aktarım",
+      "icon": "menu-icon tf-icons bx bxs-cloud-upload",
+      "url" : "backup-json",
+      "slug": "backup-json"
+    },
+    {
+      "name": "Güncelleme",
+      "icon": "menu-icon tf-icons bx bxs-server",
+      "url" : "server-update",
+      "slug": "server-update"
+    }
+    
+  ]
+}
